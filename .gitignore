@@ -1,0 +1,23 @@
+node_modules/
+dist/
+.DS_Store
+
+# Raw workspace sources used only to derive normalized portfolio assets.
+Libft/
+SO_LONG/
+ft_printf/
+ft_transcendence/
+get_next_line/
+minishell/
+push_swap/
+webserv/
+
+# Raw source media and CV files kept outside the publishable asset pipeline.
+/*.mov
+/*.pdf
+/*.png
+/*.gif
+
+# Local notes and temporary browser automation traces.
+ROADMAP.md
+.DS_Store

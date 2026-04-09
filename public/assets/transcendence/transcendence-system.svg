@@ -1,0 +1,35 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1000" rx="40" fill="#0F1219"/>
+  <text x="96" y="128" fill="#F8F0E1" font-family="IBM Plex Mono, monospace" font-size="34">ft_transcendence platform view</text>
+  <text x="96" y="170" fill="#9FADC0" font-family="IBM Plex Mono, monospace" font-size="18">Fastify + SQLite + Vite page classes + WebSocket gameplay</text>
+
+  <rect x="96" y="246" width="356" height="230" rx="30" fill="#1A1F2B" stroke="#58D1DF" stroke-opacity=".45"/>
+  <rect x="622" y="196" width="356" height="330" rx="30" fill="#1A1F2B" stroke="#F7B267" stroke-opacity=".45"/>
+  <rect x="1148" y="246" width="356" height="230" rx="30" fill="#1A1F2B" stroke="#78EFAD" stroke-opacity=".45"/>
+  <rect x="292" y="628" width="1016" height="208" rx="32" fill="#171C27" stroke="#2B3948"/>
+
+  <text x="128" y="304" fill="#58D1DF" font-family="IBM Plex Mono, monospace" font-size="22">frontend</text>
+  <text x="128" y="360" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="34">TypeScript SPA</text>
+  <text x="128" y="412" fill="#DDE5ED" font-family="Space Grotesk, sans-serif" font-size="22">page classes</text>
+  <text x="128" y="446" fill="#DDE5ED" font-family="Space Grotesk, sans-serif" font-size="22">DOM-driven rendering</text>
+
+  <text x="654" y="254" fill="#F7B267" font-family="IBM Plex Mono, monospace" font-size="22">backend</text>
+  <text x="654" y="310" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="34">Fastify service core</text>
+  <text x="654" y="362" fill="#DDE5ED" font-family="Space Grotesk, sans-serif" font-size="22">auth / user / chat / game / admin</text>
+  <text x="654" y="396" fill="#DDE5ED" font-family="Space Grotesk, sans-serif" font-size="22">JWT cookies + OAuth + 2FA</text>
+  <text x="654" y="430" fill="#DDE5ED" font-family="Space Grotesk, sans-serif" font-size="22">WebSocket endpoints</text>
+  <rect x="692" y="464" width="216" height="40" rx="18" fill="#11161F" stroke="#314355"/>
+  <text x="744" y="489" fill="#F8F0E1" font-family="IBM Plex Mono, monospace" font-size="18">SQLite state</text>
+
+  <text x="1180" y="304" fill="#78EFAD" font-family="IBM Plex Mono, monospace" font-size="22">product surface</text>
+  <text x="1180" y="360" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="34">Gameplay + social</text>
+  <text x="1180" y="412" fill="#DDE5ED" font-family="Space Grotesk, sans-serif" font-size="22">single / classic / 2v2 / tournament</text>
+  <text x="1180" y="446" fill="#DDE5ED" font-family="Space Grotesk, sans-serif" font-size="22">profile / chat / friends / history</text>
+
+  <text x="330" y="690" fill="#58D1DF" font-family="IBM Plex Mono, monospace" font-size="22">runtime model</text>
+  <text x="330" y="746" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="30">Docker Compose boots one stack that installs deps, initializes DB, builds backend/frontend, and serves both product and gameplay surfaces.</text>
+
+  <path d="M452 360H622" stroke="#58D1DF" stroke-width="6" stroke-linecap="round"/>
+  <path d="M978 360H1148" stroke="#F7B267" stroke-width="6" stroke-linecap="round"/>
+  <path d="M800 526V628" stroke="#78EFAD" stroke-width="6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,48 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1000" rx="40" fill="#0F141B"/>
+  <text x="92" y="124" fill="#F8F0E1" font-family="IBM Plex Mono, monospace" font-size="34">Operational workflow</text>
+  <text x="92" y="168" fill="#9EB0C0" font-family="IBM Plex Mono, monospace" font-size="18">from raw delivery input to route-level field outputs</text>
+
+  <rect x="92" y="284" width="290" height="180" rx="28" fill="#1A2430" stroke="#58D1DF" stroke-opacity=".5"/>
+  <rect x="456" y="284" width="290" height="180" rx="28" fill="#1A2430" stroke="#58D1DF" stroke-opacity=".5"/>
+  <rect x="820" y="284" width="290" height="180" rx="28" fill="#1A2430" stroke="#F7B267" stroke-opacity=".55"/>
+  <rect x="1184" y="284" width="290" height="180" rx="28" fill="#1A2430" stroke="#78EFAD" stroke-opacity=".55"/>
+  <rect x="274" y="604" width="290" height="180" rx="28" fill="#1A2430" stroke="#58D1DF" stroke-opacity=".4"/>
+  <rect x="638" y="604" width="290" height="180" rx="28" fill="#1A2430" stroke="#F7B267" stroke-opacity=".4"/>
+  <rect x="1002" y="604" width="290" height="180" rx="28" fill="#1A2430" stroke="#78EFAD" stroke-opacity=".4"/>
+
+  <text x="124" y="336" fill="#58D1DF" font-family="IBM Plex Mono, monospace" font-size="22">01</text>
+  <text x="124" y="388" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="32">Upload file</text>
+  <text x="124" y="432" fill="#D8E1EB" font-family="Space Grotesk, sans-serif" font-size="22">CSV, Excel, JSON, text-derived inputs</text>
+
+  <text x="488" y="336" fill="#58D1DF" font-family="IBM Plex Mono, monospace" font-size="22">02</text>
+  <text x="488" y="388" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="32">Normalize schema</text>
+  <text x="488" y="432" fill="#D8E1EB" font-family="Space Grotesk, sans-serif" font-size="22">address cleanup, center preservation</text>
+
+  <text x="852" y="336" fill="#F7B267" font-family="IBM Plex Mono, monospace" font-size="22">03</text>
+  <text x="852" y="388" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="32">Estimate fleet</text>
+  <text x="852" y="432" fill="#D8E1EB" font-family="Space Grotesk, sans-serif" font-size="22">vehicle count and capacity guidance</text>
+
+  <text x="1216" y="336" fill="#78EFAD" font-family="IBM Plex Mono, monospace" font-size="22">04</text>
+  <text x="1216" y="388" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="32">Select provider</text>
+  <text x="1216" y="432" fill="#D8E1EB" font-family="Space Grotesk, sans-serif" font-size="22">local / google / auto</text>
+
+  <text x="306" y="656" fill="#58D1DF" font-family="IBM Plex Mono, monospace" font-size="22">05</text>
+  <text x="306" y="708" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="32">Build routes</text>
+  <text x="306" y="752" fill="#D8E1EB" font-family="Space Grotesk, sans-serif" font-size="22">stop order, distance, map geometry</text>
+
+  <text x="670" y="656" fill="#F7B267" font-family="IBM Plex Mono, monospace" font-size="22">06</text>
+  <text x="670" y="708" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="32">Review warnings</text>
+  <text x="670" y="752" fill="#D8E1EB" font-family="Space Grotesk, sans-serif" font-size="22">Gemini extracts constraints and notes</text>
+
+  <text x="1034" y="656" fill="#78EFAD" font-family="IBM Plex Mono, monospace" font-size="22">07</text>
+  <text x="1034" y="708" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="32">Ship artifacts</text>
+  <text x="1034" y="752" fill="#D8E1EB" font-family="Space Grotesk, sans-serif" font-size="22">route maps, metrics, per-vehicle outputs</text>
+
+  <path d="M382 374H456" stroke="#58D1DF" stroke-width="6" stroke-linecap="round"/>
+  <path d="M746 374H820" stroke="#58D1DF" stroke-width="6" stroke-linecap="round"/>
+  <path d="M1110 374H1184" stroke="#F7B267" stroke-width="6" stroke-linecap="round"/>
+  <path d="M1328 464L1146 604" stroke="#78EFAD" stroke-width="6" stroke-linecap="round"/>
+  <path d="M564 694H638" stroke="#58D1DF" stroke-width="6" stroke-linecap="round"/>
+  <path d="M928 694H1002" stroke="#F7B267" stroke-width="6" stroke-linecap="round"/>
+</svg>
