@@ -1,0 +1,101 @@
+<svg width="1440" height="920" viewBox="0 0 1440 920" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="180" y1="48" x2="1248" y2="868" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101722" />
+      <stop offset="1" stop-color="#192433" />
+    </linearGradient>
+    <linearGradient id="phone" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#0D131B" />
+      <stop offset="1" stop-color="#121E2B" />
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#172130" />
+      <stop offset="1" stop-color="#0F1823" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1440" height="920" rx="40" fill="url(#bg)" />
+  <circle cx="214" cy="152" r="170" fill="#7AD9EB" fill-opacity="0.08" />
+  <circle cx="1210" cy="786" r="198" fill="#F0B36E" fill-opacity="0.08" />
+
+  <text x="92" y="112" fill="#F6EFE5" font-family="Space Grotesk, sans-serif" font-size="52" font-weight="700">
+    Stokchu Mobile Surface
+  </text>
+  <text x="92" y="158" fill="#F0B36E" font-family="IBM Plex Mono, monospace" font-size="22" letter-spacing="3">
+    VERIFIED FROM LOCAL EXPO SCREEN FLOWS
+  </text>
+
+  <g transform="translate(88 232)">
+    <rect width="280" height="560" rx="38" fill="url(#phone)" stroke="rgba(255,255,255,0.12)" />
+    <rect x="22" y="22" width="236" height="516" rx="28" fill="url(#panel)" stroke="rgba(255,255,255,0.08)" />
+    <rect x="96" y="10" width="88" height="10" rx="5" fill="#2A3A4E" />
+    <text x="46" y="72" fill="#F6EFE5" font-family="Space Grotesk, sans-serif" font-size="24" font-weight="700">Enrollment</text>
+    <text x="46" y="102" fill="#AEB8C8" font-family="Space Grotesk, sans-serif" font-size="15">QR pairing and backend handshake</text>
+    <rect x="46" y="138" width="188" height="106" rx="22" fill="#162433" stroke="#294359" />
+    <text x="74" y="198" fill="#7AD9EB" font-family="IBM Plex Mono, monospace" font-size="22">SCAN QR</text>
+    <rect x="46" y="276" width="188" height="48" rx="16" fill="#0F1823" stroke="#31465A" />
+    <rect x="46" y="340" width="188" height="48" rx="16" fill="#0F1823" stroke="#31465A" />
+    <rect x="46" y="404" width="188" height="86" rx="18" fill="#132131" stroke="#294359" />
+    <text x="62" y="304" fill="#AEB8C8" font-family="Space Grotesk, sans-serif" font-size="14">Backend address</text>
+    <text x="62" y="368" fill="#AEB8C8" font-family="Space Grotesk, sans-serif" font-size="14">Enrollment token</text>
+    <text x="62" y="434" fill="#F0B36E" font-family="IBM Plex Mono, monospace" font-size="14">Status</text>
+    <text x="62" y="462" fill="#F6EFE5" font-family="Space Grotesk, sans-serif" font-size="16">Device approved,</text>
+    <text x="62" y="486" fill="#F6EFE5" font-family="Space Grotesk, sans-serif" font-size="16">warehouse selection pending.</text>
+  </g>
+
+  <g transform="translate(404 232)">
+    <rect width="280" height="560" rx="38" fill="url(#phone)" stroke="rgba(255,255,255,0.12)" />
+    <rect x="22" y="22" width="236" height="516" rx="28" fill="url(#panel)" stroke="rgba(255,255,255,0.08)" />
+    <rect x="96" y="10" width="88" height="10" rx="5" fill="#2A3A4E" />
+    <text x="46" y="72" fill="#F6EFE5" font-family="Space Grotesk, sans-serif" font-size="24" font-weight="700">Inventory</text>
+    <text x="46" y="102" fill="#AEB8C8" font-family="Space Grotesk, sans-serif" font-size="15">Search, barcode lookup, low-stock focus</text>
+    <rect x="46" y="138" width="188" height="42" rx="14" fill="#0F1823" stroke="#31465A" />
+    <text x="62" y="164" fill="#AEB8C8" font-family="Space Grotesk, sans-serif" font-size="14">Search or scan barcode...</text>
+    <rect x="46" y="208" width="188" height="84" rx="18" fill="#132131" stroke="#294359" />
+    <rect x="46" y="308" width="188" height="84" rx="18" fill="#132131" stroke="#294359" />
+    <rect x="46" y="408" width="188" height="84" rx="18" fill="#132131" stroke="#294359" />
+    <text x="62" y="238" fill="#F6EFE5" font-family="Space Grotesk, sans-serif" font-size="18" font-weight="700">Silver Ring</text>
+    <text x="62" y="262" fill="#AEB8C8" font-family="Space Grotesk, sans-serif" font-size="14">Barcode 869... • Stock 12</text>
+    <text x="62" y="338" fill="#F6EFE5" font-family="Space Grotesk, sans-serif" font-size="18" font-weight="700">Stone Bracelet</text>
+    <text x="62" y="362" fill="#AEB8C8" font-family="Space Grotesk, sans-serif" font-size="14">Barcode 472... • Low stock</text>
+    <text x="62" y="438" fill="#F6EFE5" font-family="Space Grotesk, sans-serif" font-size="18" font-weight="700">Necklace</text>
+    <text x="62" y="462" fill="#AEB8C8" font-family="Space Grotesk, sans-serif" font-size="14">Barcode 154... • Detail link</text>
+  </g>
+
+  <g transform="translate(720 232)">
+    <rect width="280" height="560" rx="38" fill="url(#phone)" stroke="rgba(255,255,255,0.12)" />
+    <rect x="22" y="22" width="236" height="516" rx="28" fill="url(#panel)" stroke="rgba(255,255,255,0.08)" />
+    <rect x="96" y="10" width="88" height="10" rx="5" fill="#2A3A4E" />
+    <text x="46" y="72" fill="#F6EFE5" font-family="Space Grotesk, sans-serif" font-size="24" font-weight="700">Checkout</text>
+    <text x="46" y="102" fill="#AEB8C8" font-family="Space Grotesk, sans-serif" font-size="15">Cart building and customer-aware sale</text>
+    <rect x="46" y="144" width="188" height="72" rx="18" fill="#132131" stroke="#294359" />
+    <rect x="46" y="232" width="188" height="72" rx="18" fill="#132131" stroke="#294359" />
+    <text x="62" y="174" fill="#F6EFE5" font-family="Space Grotesk, sans-serif" font-size="18" font-weight="700">Bracelet x2</text>
+    <text x="62" y="198" fill="#AEB8C8" font-family="Space Grotesk, sans-serif" font-size="14">449.90 TL</text>
+    <text x="62" y="262" fill="#F6EFE5" font-family="Space Grotesk, sans-serif" font-size="18" font-weight="700">Ring x1</text>
+    <text x="62" y="286" fill="#AEB8C8" font-family="Space Grotesk, sans-serif" font-size="14">289.90 TL</text>
+    <rect x="46" y="332" width="188" height="72" rx="18" fill="#162433" stroke="#37617A" />
+    <text x="62" y="360" fill="#7AD9EB" font-family="IBM Plex Mono, monospace" font-size="16">CUSTOMER SELECTED</text>
+    <text x="62" y="384" fill="#F6EFE5" font-family="Space Grotesk, sans-serif" font-size="16">Receipt + inventory sync</text>
+    <rect x="46" y="432" width="188" height="54" rx="18" fill="#F0B36E" />
+    <text x="90" y="466" fill="#101722" font-family="Space Grotesk, sans-serif" font-size="18" font-weight="700">Complete Sale</text>
+  </g>
+
+  <g transform="translate(1036 232)">
+    <rect width="280" height="560" rx="38" fill="url(#phone)" stroke="rgba(255,255,255,0.12)" />
+    <rect x="22" y="22" width="236" height="516" rx="28" fill="url(#panel)" stroke="rgba(255,255,255,0.08)" />
+    <rect x="96" y="10" width="88" height="10" rx="5" fill="#2A3A4E" />
+    <text x="46" y="72" fill="#F6EFE5" font-family="Space Grotesk, sans-serif" font-size="24" font-weight="700">History</text>
+    <text x="46" y="102" fill="#AEB8C8" font-family="Space Grotesk, sans-serif" font-size="15">Transactions and post-sale traceability</text>
+    <rect x="46" y="148" width="188" height="92" rx="18" fill="#132131" stroke="#294359" />
+    <rect x="46" y="256" width="188" height="92" rx="18" fill="#132131" stroke="#294359" />
+    <rect x="46" y="364" width="188" height="92" rx="18" fill="#132131" stroke="#294359" />
+    <text x="62" y="178" fill="#F6EFE5" font-family="Space Grotesk, sans-serif" font-size="17" font-weight="700">TRX-2026-041</text>
+    <text x="62" y="202" fill="#AEB8C8" font-family="Space Grotesk, sans-serif" font-size="14">Warehouse 01 • 739.80 TL</text>
+    <text x="62" y="226" fill="#7AD9EB" font-family="IBM Plex Mono, monospace" font-size="14">PDF + mail receipt</text>
+    <text x="62" y="286" fill="#F6EFE5" font-family="Space Grotesk, sans-serif" font-size="17" font-weight="700">TRX-2026-040</text>
+    <text x="62" y="310" fill="#AEB8C8" font-family="Space Grotesk, sans-serif" font-size="14">Customer attached</text>
+    <text x="62" y="394" fill="#F6EFE5" font-family="Space Grotesk, sans-serif" font-size="17" font-weight="700">TRX-2026-039</text>
+    <text x="62" y="418" fill="#AEB8C8" font-family="Space Grotesk, sans-serif" font-size="14">Stock mutation persisted</text>
+  </g>
+</svg>

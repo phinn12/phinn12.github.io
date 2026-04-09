@@ -25,7 +25,7 @@ export const siteMeta = {
   location: localized("Istanbul, Turkey", "Istanbul, Turkiye"),
   email: "phinn121@gmail.com",
   github: "https://github.com/phinn12",
-  linkedin: "",
+  linkedin: "https://www.linkedin.com/in/ibrahim-kocak42/",
   cv: "./assets/cv/ibrahim-kocak-cv.pdf",
   socialCard: "./assets/brand/portfolio-social-card.png",
 };
@@ -200,6 +200,26 @@ export const featuredProjects: Project[] = [
       metric("AI-assisted notes", "AI destekli notlar", "Copilot support", "Copilot destegi"),
     ],
     gallery: [
+      {
+        type: "image",
+        src: "./assets/nexusroute/nexusroute-route-map-clean.png",
+        alt: localized("NexusRoute overview route artifact", "NexusRoute genel rota artifact'i"),
+        caption: localized(
+          "A real generated overview artifact showing clustered stops, center grouping, and route geometry after the optimization pass.",
+          "Optimizasyon gecisinden sonra clustered duraklari, merkez gruplanmasini ve rota geometrisini gosteren gercek bir overview artifact'i."
+        ),
+        sourceNote: "Captured from a generated local route artifact on 2026-04-09.",
+      },
+      {
+        type: "image",
+        src: "./assets/nexusroute/nexusroute-vehicle-map-clean.png",
+        alt: localized("NexusRoute vehicle route map", "NexusRoute arac rota haritasi"),
+        caption: localized(
+          "Vehicle-level HTML map artifact used for dispatch review, route checks, and per-vehicle coordination.",
+          "Dispatch incelemesi, rota kontrolu ve arac bazli koordinasyon icin kullanilan arac seviyesinde HTML harita artifact'i."
+        ),
+        sourceNote: "Captured from a generated local vehicle map artifact on 2026-04-09.",
+      },
       {
         type: "image",
         src: "./assets/nexusroute/nexusroute-live-site.png",
@@ -412,6 +432,16 @@ export const featuredProjects: Project[] = [
         ),
         sourceNote: "Captured from local product video supplied in the workspace.",
         masked: true,
+      },
+      {
+        type: "diagram",
+        src: "./assets/stokchu/stokchu-mobile-surface.svg",
+        alt: localized("Stokchu mobile screen board", "Stokchu mobil ekran panosu"),
+        caption: localized(
+          "Verified mobile surface board covering enrollment, inventory, checkout, and transaction history flows derived from the local Expo source.",
+          "Yerel Expo kaynagindan dogrulanan enrollment, envanter, checkout ve islem gecmisi akislarini gosteren mobil yuzey panosu."
+        ),
+        sourceNote: "Generated from verified local mobile screen implementations because no reusable mobile runtime capture existed in the repository.",
       },
       {
         type: "diagram",
@@ -826,7 +856,7 @@ export const archiveProjects: ArchiveProject[] = [
       "Map validation, erisebilirlik kontrolu, collectible kurallari ve custom sprite render iceren kucuk bir 2D oyun."
     ),
     media: {
-      src: "./assets/archive/so-long-preview.png",
+      src: "./assets/archive/so-long-demo.gif",
       alt: localized("SO_LONG preview", "SO_LONG onizleme"),
     },
     terminalLabel: localized("runtime demo", "calisma demosu"),

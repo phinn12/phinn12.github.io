@@ -137,12 +137,35 @@ const renderLocaleToggle = (): string => `
   </div>
 `;
 
+const renderAssetPreview = (asset: GalleryAsset, className: string): string => {
+  const src = asset.type === "video" ? asset.poster ?? asset.src : asset.src;
+  const badge =
+    asset.type === "video"
+      ? currentLocale === "tr"
+        ? "Video"
+        : "Video"
+      : asset.type === "diagram"
+        ? currentLocale === "tr"
+          ? "Diyagram"
+          : "Diagram"
+        : null;
+
+  return `
+    <div class="${className}">
+      <img src="${src}" alt="${pick(asset.alt, currentLocale)}" loading="lazy" />
+      ${badge ? `<span class="preview-badge">${badge}</span>` : ""}
+    </div>
+  `;
+};
+
 const renderHeader = (): string => `
   <a class="skip-link" href="#main-content">${currentLocale === "tr" ? "Ana icerige gec" : "Skip to main content"}</a>
   <header class="site-header">
     <div class="shell header-inner">
       <a class="brand" href="${homeHref()}">
-        <span class="brand-kicker">IB</span>
+        <span class="brand-avatar" aria-hidden="true">
+          <img src="./assets/profile/ibrahim-kocak-portrait.jpeg" alt="" />
+        </span>
         <span>
           <strong>${siteMeta.name}</strong>
           <span>@${siteMeta.handle}</span>
@@ -216,22 +239,38 @@ const renderProjectLinks = (project: Project): string =>
     })
     .join("");
 
+const renderHeroSignals = (): string =>
+  featuredProjects
+    .map(
+      (project) => `
+        <article class="signal-card">
+          <span>${project.title}</span>
+          <strong>${pick(project.tag, currentLocale)}</strong>
+          <p>${pick(project.status, currentLocale)}</p>
+        </article>
+      `
+    )
+    .join("");
+
 const renderFeaturedCards = (): string =>
   featuredProjects
     .map(
       (project) => `
         <article class="feature-card">
-          <div class="feature-card-top">
-            <span class="eyebrow">${pick(project.tag, currentLocale)}</span>
-            <span class="card-year">${project.year}</span>
+          ${renderAssetPreview(project.gallery[0], "feature-preview")}
+          <div class="feature-card-body">
+            <div class="feature-card-top">
+              <span class="eyebrow">${pick(project.tag, currentLocale)}</span>
+              <span class="card-year">${project.year}</span>
+            </div>
+            <h3>${project.title}</h3>
+            <p class="feature-summary">${pick(project.summary, currentLocale)}</p>
+            <p class="feature-impact">${pick(project.impact, currentLocale)}</p>
+            <div class="chip-wrap">
+              ${project.stack.slice(0, 6).map((item) => `<span class="chip">${escapeHtml(item)}</span>`).join("")}
+            </div>
+            <a class="feature-link" href="${projectHref(project.slug)}">${currentLocale === "tr" ? "Case study ac" : "Open case study"}</a>
           </div>
-          <h3>${project.title}</h3>
-          <p class="feature-summary">${pick(project.summary, currentLocale)}</p>
-          <p class="feature-impact">${pick(project.impact, currentLocale)}</p>
-          <div class="chip-wrap">
-            ${project.stack.slice(0, 6).map((item) => `<span class="chip">${escapeHtml(item)}</span>`).join("")}
-          </div>
-          <a class="feature-link" href="${projectHref(project.slug)}">${currentLocale === "tr" ? "Case study ac" : "Open case study"}</a>
         </article>
       `
     )
@@ -360,19 +399,33 @@ const renderHome = (): string => `
             <a class="cta-button is-secondary" href="${siteMeta.cv}" download>${pick(homeCopy.heroCtaSecondary, currentLocale)}</a>
             <a class="cta-button is-ghost" href="#contact">${pick(homeCopy.heroCtaGhost, currentLocale)}</a>
           </div>
+          <div class="hero-signal-grid">
+            ${renderHeroSignals()}
+          </div>
         </div>
         <aside class="hero-aside route-grid">
-          <div class="hero-badge">
-            <span>${currentLocale === "tr" ? "Konum" : "Location"}</span>
-            <strong>${pick(siteMeta.location, currentLocale)}</strong>
+          <div class="portrait-card">
+            <div class="portrait-frame">
+              <img src="./assets/profile/ibrahim-kocak-portrait.jpeg" alt="${siteMeta.name}" loading="eager" />
+            </div>
+            <div class="portrait-copy">
+              <span>42 Istanbul / @${siteMeta.handle}</span>
+              <strong>${currentLocale === "tr" ? "Backend, sistemler ve operasyonel urun akislarina odaklaniyorum." : "Focused on backend, systems, and operational product flows."}</strong>
+            </div>
           </div>
-          <div class="hero-badge">
-            <span>GitHub</span>
-            <strong>@${siteMeta.handle}</strong>
-          </div>
-          <div class="hero-badge">
-            <span>${currentLocale === "tr" ? "Odak" : "Focus"}</span>
-            <strong>${currentLocale === "tr" ? "Sistemler + operasyon urunleri" : "Systems + operational products"}</strong>
+          <div class="hero-info-grid">
+            <div class="hero-badge">
+              <span>${currentLocale === "tr" ? "Konum" : "Location"}</span>
+              <strong>${pick(siteMeta.location, currentLocale)}</strong>
+            </div>
+            <div class="hero-badge">
+              <span>GitHub</span>
+              <strong>@${siteMeta.handle}</strong>
+            </div>
+            <div class="hero-badge">
+              <span>${currentLocale === "tr" ? "Odak" : "Focus"}</span>
+              <strong>${currentLocale === "tr" ? "Sistemler + operasyon urunleri" : "Systems + operational products"}</strong>
+            </div>
           </div>
           <div class="metrics-grid compact">
             ${renderMetrics()}
@@ -504,6 +557,9 @@ const renderProject = (project: Project): string => `
           </div>
         </div>
         <aside class="project-sidebar route-grid">
+          <div class="project-lead">
+            ${renderAssetPreview(project.gallery[0], "project-lead-media")}
+          </div>
           <div class="side-block">
             <span>${currentLocale === "tr" ? "Rol" : "Role"}</span>
             <strong>${pick(project.role, currentLocale)}</strong>
