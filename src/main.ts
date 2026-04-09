@@ -30,7 +30,7 @@ const escapeHtml = (value: string): string =>
 const pageTitle = (): string => {
   if (page === "home") {
     return currentLocale === "tr"
-      ? "Ibrahim Kocak | Sistem ve Urun Muhendisligi"
+      ? "Ibrahim Kocak | Sistem ve Ürün Mühendisliği"
       : "Ibrahim Kocak | Systems & Product Engineering";
   }
 
@@ -61,7 +61,7 @@ const pageSocialImage = (): string => {
 
 const pageSocialAlt = (): string => {
   if (page === "home") {
-    return currentLocale === "tr" ? "Ibrahim Kocak portfoy sosyal karti" : "Ibrahim Kocak portfolio social card";
+    return currentLocale === "tr" ? "Ibrahim Kocak portföy sosyal kartı" : "Ibrahim Kocak portfolio social card";
   }
 
   const leadAsset = featuredProjectMap[page].gallery[0];
@@ -159,7 +159,7 @@ const renderAssetPreview = (asset: GalleryAsset, className: string): string => {
 };
 
 const renderHeader = (): string => `
-  <a class="skip-link" href="#main-content">${currentLocale === "tr" ? "Ana icerige gec" : "Skip to main content"}</a>
+  <a class="skip-link" href="#main-content">${currentLocale === "tr" ? "Ana içeriğe geç" : "Skip to main content"}</a>
   <header class="site-header">
     <div class="shell header-inner">
       <a class="brand" href="${homeHref()}">
@@ -269,7 +269,7 @@ const renderFeaturedCards = (): string =>
             <div class="chip-wrap">
               ${project.stack.slice(0, 6).map((item) => `<span class="chip">${escapeHtml(item)}</span>`).join("")}
             </div>
-            <a class="feature-link" href="${projectHref(project.slug)}">${currentLocale === "tr" ? "Case study ac" : "Open case study"}</a>
+            <a class="feature-link" href="${projectHref(project.slug)}">${currentLocale === "tr" ? "Case study aç" : "Open case study"}</a>
           </div>
         </article>
       `
@@ -320,15 +320,15 @@ const renderCvHighlights = (): string => {
   const highlights =
     currentLocale === "tr"
       ? [
-          "42 Istanbul yazilim muhendisligi ogrencisi",
-          "C / C++ / Unix / networking odakli sistem arka plani",
-          "Rota optimizasyonu, inventory operasyonlari ve realtime urunler",
-          "Pazaryeri ve online satis operasyon deneyimi",
+          "42 İstanbul'da Common Core tamamlandı, RNCP süreci devam ediyor",
+          "C / C++ / Unix / networking odaklı güçlü sistem temeli",
+          "Backend sistemleri, rota optimizasyonu ve operasyonel ürün geliştirme",
+          "Pazaryeri ve online satış operasyon deneyimi",
         ]
       : [
-          "42 Istanbul software engineering student",
-          "C / C++ / Unix / networking systems background",
-          "Route optimization, inventory operations, and realtime products",
+          "42 Istanbul Common Core completed, RNCP phase in progress",
+          "Strong C / C++ / Unix / networking systems background",
+          "Backend systems, route optimization, and operational product delivery",
           "Marketplace and online sales operations experience",
         ];
 
@@ -344,7 +344,9 @@ const renderCvHighlights = (): string => {
         </ul>
         <div class="button-row">
           <a class="cta-button is-primary" href="${siteMeta.cv}" download>${currentLocale === "tr" ? "CV indir" : "Download CV"}</a>
+          <a class="cta-button is-secondary" href="${siteMeta.cvView}" target="_blank" rel="noreferrer noopener">${currentLocale === "tr" ? "Drive'da aç" : "Open on Drive"}</a>
           <a class="cta-button is-secondary" href="${siteMeta.github}" target="_blank" rel="noreferrer noopener">GitHub</a>
+          <a class="cta-button is-ghost" href="${siteMeta.linkedin}" target="_blank" rel="noreferrer noopener">LinkedIn</a>
         </div>
       </div>
     </div>
@@ -357,13 +359,13 @@ const renderContactLinks = (): string => {
     ? `
       <a class="contact-card" href="${siteMeta.linkedin}" target="_blank" rel="noreferrer noopener">
         <span class="contact-label">${linkedinLabel}</span>
-        <strong>${currentLocale === "tr" ? "Profil ac" : "Open profile"}</strong>
+        <strong>${currentLocale === "tr" ? "Profil aç" : "Open profile"}</strong>
       </a>
     `
     : `
       <div class="contact-card is-muted">
         <span class="contact-label">${linkedinLabel}</span>
-        <strong>${currentLocale === "tr" ? "Istek uzerine" : "Available on request"}</strong>
+        <strong>${currentLocale === "tr" ? "İstek üzerine" : "Available on request"}</strong>
       </div>
     `;
 
@@ -378,9 +380,9 @@ const renderContactLinks = (): string => {
         <strong>@${siteMeta.handle}</strong>
       </a>
       ${linkedinCard}
-      <a class="contact-card" href="${siteMeta.cv}" download>
+      <a class="contact-card" href="${siteMeta.cvView}" target="_blank" rel="noreferrer noopener">
         <span class="contact-label">CV</span>
-        <strong>${currentLocale === "tr" ? "PDF indir" : "Download PDF"}</strong>
+        <strong>${currentLocale === "tr" ? "Drive'da aç" : "Open on Drive"}</strong>
       </a>
     </div>
   `;
@@ -409,8 +411,8 @@ const renderHome = (): string => `
               <img src="./assets/profile/ibrahim-kocak-portrait.jpeg" alt="${siteMeta.name}" loading="eager" />
             </div>
             <div class="portrait-copy">
-              <span>42 Istanbul / @${siteMeta.handle}</span>
-              <strong>${currentLocale === "tr" ? "Backend, sistemler ve operasyonel urun akislarina odaklaniyorum." : "Focused on backend, systems, and operational product flows."}</strong>
+              <span>${currentLocale === "tr" ? "42 İstanbul" : "42 Istanbul"} / @${siteMeta.handle}</span>
+              <strong>${currentLocale === "tr" ? "Backend, sistemler ve operasyonel ürün akışlarına odaklanıyorum." : "Focused on backend, systems, and operational product flows."}</strong>
             </div>
           </div>
           <div class="hero-info-grid">
@@ -424,7 +426,7 @@ const renderHome = (): string => `
             </div>
             <div class="hero-badge">
               <span>${currentLocale === "tr" ? "Odak" : "Focus"}</span>
-              <strong>${currentLocale === "tr" ? "Sistemler + operasyon urunleri" : "Systems + operational products"}</strong>
+              <strong>${currentLocale === "tr" ? "Sistemler + operasyon ürünleri" : "Systems + operational products"}</strong>
             </div>
           </div>
           <div class="metrics-grid compact">
@@ -507,7 +509,7 @@ const renderGallery = (asset: GalleryAsset): string => {
         <div class="gallery-media ${asset.masked ? "is-masked" : ""}">
           <video controls playsinline preload="metadata" poster="${asset.poster ?? ""}">
             <source src="${asset.src}" type="${asset.mimeType ?? "video/mp4"}" />
-            ${currentLocale === "tr" ? "Tarayiciniz video etiketini desteklemiyor." : "Your browser does not support the video tag."}
+            ${currentLocale === "tr" ? "Tarayıcınız video etiketini desteklemiyor." : "Your browser does not support the video tag."}
           </video>
           ${asset.masked ? `<div class="media-mask" aria-hidden="true"></div>` : ""}
         </div>
@@ -547,7 +549,7 @@ const renderProject = (project: Project): string => `
     <section class="project-hero">
       <div class="shell project-hero-grid">
         <div class="project-copy">
-          <a class="back-link" href="${homeHref("featured-work")}">${currentLocale === "tr" ? "Ana sayfaya don" : "Back to home"}</a>
+          <a class="back-link" href="${homeHref("featured-work")}">${currentLocale === "tr" ? "Ana sayfaya dön" : "Back to home"}</a>
           <span class="eyebrow">${pick(project.tag, currentLocale)}</span>
           <h1>${project.title}</h1>
           <p class="hero-summary">${pick(project.summary, currentLocale)}</p>
@@ -570,7 +572,7 @@ const renderProject = (project: Project): string => `
           </div>
           <div class="side-block">
             <span>${currentLocale === "tr" ? "Gizlilik" : "Privacy"}</span>
-            <strong>${project.privacyMode === "public" ? "Public" : currentLocale === "tr" ? "Private / anonimlestirilmis" : "Private / anonymized"}</strong>
+            <strong>${project.privacyMode === "public" ? "Public" : currentLocale === "tr" ? "Private / anonimleştirilmiş" : "Private / anonymized"}</strong>
           </div>
           <div class="metrics-grid compact">
             ${project.metrics
@@ -592,7 +594,7 @@ const renderProject = (project: Project): string => `
       <div class="split-section">
         <div>
           <span class="section-kicker">${currentLocale === "tr" ? "Odak" : "Focus"}</span>
-          <h2>${currentLocale === "tr" ? "Ne cozdum?" : "What did I solve?"}</h2>
+          <h2>${currentLocale === "tr" ? "Ne çözdüm?" : "What did I solve?"}</h2>
         </div>
         <div class="long-copy">
           <p>${pick(project.impact, currentLocale)}</p>
@@ -603,7 +605,7 @@ const renderProject = (project: Project): string => `
     <section class="section section-soft">
       <div class="shell">
         <span class="section-kicker">${currentLocale === "tr" ? "Galeri" : "Gallery"}</span>
-        <h2>${currentLocale === "tr" ? "Dogrulanmis gorseller" : "Verified visuals"}</h2>
+        <h2>${currentLocale === "tr" ? "Doğrulanmış görseller" : "Verified visuals"}</h2>
         <div class="gallery-grid">
           ${project.gallery.map(renderGallery).join("")}
         </div>
@@ -613,7 +615,7 @@ const renderProject = (project: Project): string => `
     <section class="section shell">
       <div class="project-layout">
         <div>
-          <span class="section-kicker">${currentLocale === "tr" ? "Ozellikler" : "Capabilities"}</span>
+          <span class="section-kicker">${currentLocale === "tr" ? "Özellikler" : "Capabilities"}</span>
           <h2>${currentLocale === "tr" ? "Temel yetenekler" : "Key capabilities"}</h2>
           <div class="body-grid">
             ${project.features
@@ -640,8 +642,8 @@ const renderProject = (project: Project): string => `
 
     <section class="section section-soft">
       <div class="shell">
-        <span class="section-kicker">${currentLocale === "tr" ? "Is akis" : "Workflow"}</span>
-        <h2>${currentLocale === "tr" ? "Nasıl isliyor?" : "How it works"}</h2>
+        <span class="section-kicker">${currentLocale === "tr" ? "İş akışı" : "Workflow"}</span>
+        <h2>${currentLocale === "tr" ? "Nasıl işliyor?" : "How it works"}</h2>
         <div class="workflow-grid">
           ${project.workflow
             .map(
@@ -660,7 +662,7 @@ const renderProject = (project: Project): string => `
 
     <section class="section shell">
       <span class="section-kicker">${currentLocale === "tr" ? "Mimari" : "Architecture"}</span>
-      <h2>${currentLocale === "tr" ? "Sistem duzeni" : "System layout"}</h2>
+      <h2>${currentLocale === "tr" ? "Sistem düzeni" : "System layout"}</h2>
       <div class="body-grid">
         ${renderProjectSections(project.architecture)}
       </div>
@@ -669,7 +671,7 @@ const renderProject = (project: Project): string => `
     <section class="section section-soft">
       <div class="shell">
         <span class="section-kicker">${currentLocale === "tr" ? "Kanıtlar" : "Evidence"}</span>
-        <h2>${currentLocale === "tr" ? "Dogrulanmis notlar" : "Verified notes"}</h2>
+        <h2>${currentLocale === "tr" ? "Doğrulanmış notlar" : "Verified notes"}</h2>
         <ul class="timeline-list">
           ${(pick(project.evidence, currentLocale) as string[]).map((item) => `<li>${item}</li>`).join("")}
         </ul>

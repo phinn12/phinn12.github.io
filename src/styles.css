@@ -155,7 +155,7 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 24%;
+  object-position: center 16%;
 }
 
 .site-nav {
@@ -297,7 +297,7 @@ button {
 .project-copy h1,
 .section h2 {
   margin: 0.4rem 0 0;
-  font-size: clamp(2.4rem, 4vw, 5rem);
+  font-size: clamp(2.1rem, 3.6vw, 4.35rem);
   line-height: 1.02;
   font-family: "Fraunces", serif;
   font-weight: 700;
@@ -305,7 +305,7 @@ button {
 }
 
 .section h2 {
-  font-size: clamp(1.9rem, 3vw, 3rem);
+  font-size: clamp(1.65rem, 2.4vw, 2.55rem);
 }
 
 .hero-summary,
@@ -319,7 +319,7 @@ button {
 .feature-impact {
   color: var(--text-soft);
   line-height: 1.75;
-  font-size: 1rem;
+  font-size: 0.96rem;
 }
 
 .hero-summary {
@@ -413,7 +413,7 @@ button {
 }
 
 .metric-value {
-  font-size: 1.15rem;
+  font-size: 1.05rem;
   font-weight: 700;
 }
 
@@ -513,7 +513,7 @@ button {
 .workflow-card h3,
 .stack-panel h3 {
   margin: 0.5rem 0 0.85rem;
-  font-size: 1.16rem;
+  font-size: 1.08rem;
 }
 
 .timeline-role {
@@ -617,7 +617,7 @@ button {
 
 .signal-card strong,
 .portrait-copy strong {
-  font-size: 1rem;
+  font-size: 0.94rem;
   line-height: 1.45;
 }
 
@@ -646,7 +646,7 @@ button {
   min-height: 320px;
   max-height: 420px;
   object-fit: cover;
-  object-position: center 22%;
+  object-position: center 12%;
 }
 
 .portrait-copy {
@@ -917,7 +917,7 @@ button {
 
   .hero-copy h1,
   .project-copy h1 {
-    font-size: clamp(2rem, 10vw, 3.2rem);
+    font-size: clamp(1.85rem, 9vw, 2.85rem);
   }
 
   .metrics-grid {
