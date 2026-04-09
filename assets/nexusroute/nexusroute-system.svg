@@ -1,0 +1,43 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1000" rx="40" fill="#0F141B"/>
+  <rect x="48" y="48" width="1504" height="904" rx="28" fill="#131B25" stroke="#243343"/>
+  <text x="96" y="132" fill="#F8F0E1" font-family="IBM Plex Mono, monospace" font-size="34">NexusRoute System View</text>
+  <text x="96" y="172" fill="#93A2B3" font-family="IBM Plex Mono, monospace" font-size="18">verified from README, source tree, and live deployment link</text>
+
+  <rect x="96" y="236" width="360" height="214" rx="28" fill="#1B2631" stroke="#58D1DF" stroke-opacity=".45"/>
+  <text x="128" y="292" fill="#58D1DF" font-family="IBM Plex Mono, monospace" font-size="22">Streamlit UI</text>
+  <text x="128" y="338" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="34">Dispatcher workflow</text>
+  <text x="128" y="390" fill="#D5DCE4" font-family="Space Grotesk, sans-serif" font-size="22">Upload files</text>
+  <text x="128" y="425" fill="#D5DCE4" font-family="Space Grotesk, sans-serif" font-size="22">choose local / google / auto</text>
+  <text x="128" y="460" fill="#D5DCE4" font-family="Space Grotesk, sans-serif" font-size="22">inspect maps and artifacts</text>
+
+  <rect x="620" y="192" width="360" height="298" rx="28" fill="#1B2631" stroke="#F7B267" stroke-opacity=".55"/>
+  <text x="652" y="250" fill="#F7B267" font-family="IBM Plex Mono, monospace" font-size="22">FastAPI job layer</text>
+  <text x="652" y="296" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="34">Routing service</text>
+  <text x="652" y="346" fill="#D5DCE4" font-family="Space Grotesk, sans-serif" font-size="22">POST /api/jobs</text>
+  <text x="652" y="381" fill="#D5DCE4" font-family="Space Grotesk, sans-serif" font-size="22">job state + artifacts</text>
+  <text x="652" y="416" fill="#D5DCE4" font-family="Space Grotesk, sans-serif" font-size="22">copilot extract / summarize</text>
+  <text x="652" y="451" fill="#D5DCE4" font-family="Space Grotesk, sans-serif" font-size="22">reusable provider abstraction</text>
+
+  <rect x="1144" y="236" width="360" height="214" rx="28" fill="#1B2631" stroke="#78EFAD" stroke-opacity=".5"/>
+  <text x="1176" y="292" fill="#78EFAD" font-family="IBM Plex Mono, monospace" font-size="22">Provider layer</text>
+  <text x="1176" y="338" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="34">Optimization</text>
+  <text x="1176" y="390" fill="#D5DCE4" font-family="Space Grotesk, sans-serif" font-size="22">local graph + OR-Tools</text>
+  <text x="1176" y="425" fill="#D5DCE4" font-family="Space Grotesk, sans-serif" font-size="22">Google routes fallback</text>
+  <text x="1176" y="460" fill="#D5DCE4" font-family="Space Grotesk, sans-serif" font-size="22">Gemini operational notes</text>
+
+  <rect x="300" y="620" width="1000" height="236" rx="30" fill="#171F2A" stroke="#2A394A"/>
+  <text x="340" y="680" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="34">Artifact output</text>
+  <rect x="340" y="722" width="196" height="92" rx="18" fill="#11161F" stroke="#33465A"/>
+  <rect x="572" y="722" width="196" height="92" rx="18" fill="#11161F" stroke="#33465A"/>
+  <rect x="804" y="722" width="196" height="92" rx="18" fill="#11161F" stroke="#33465A"/>
+  <rect x="1036" y="722" width="196" height="92" rx="18" fill="#11161F" stroke="#33465A"/>
+  <text x="370" y="776" fill="#D5DCE4" font-family="IBM Plex Mono, monospace" font-size="20">normalized.csv</text>
+  <text x="617" y="776" fill="#D5DCE4" font-family="IBM Plex Mono, monospace" font-size="20">route_plan.json</text>
+  <text x="854" y="776" fill="#D5DCE4" font-family="IBM Plex Mono, monospace" font-size="20">metrics.json</text>
+  <text x="1074" y="776" fill="#D5DCE4" font-family="IBM Plex Mono, monospace" font-size="20">vehicle maps</text>
+
+  <path d="M456 344H620" stroke="#58D1DF" stroke-width="6" stroke-linecap="round"/>
+  <path d="M980 344H1144" stroke="#F7B267" stroke-width="6" stroke-linecap="round"/>
+  <path d="M800 490V620" stroke="#78EFAD" stroke-width="6" stroke-linecap="round"/>
+</svg>

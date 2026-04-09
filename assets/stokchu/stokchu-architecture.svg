@@ -1,0 +1,38 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1000" rx="40" fill="#10141B"/>
+  <rect x="70" y="72" width="1460" height="856" rx="32" fill="#141C26" stroke="#263545"/>
+  <text x="116" y="146" fill="#F8F0E1" font-family="IBM Plex Mono, monospace" font-size="34">Cross-platform architecture</text>
+  <text x="116" y="188" fill="#9FB0C0" font-family="IBM Plex Mono, monospace" font-size="18">Electron + Expo + Spring Boot + PostgreSQL</text>
+
+  <rect x="116" y="270" width="372" height="420" rx="30" fill="#192330" stroke="#58D1DF" stroke-opacity=".42"/>
+  <rect x="614" y="220" width="372" height="520" rx="30" fill="#192330" stroke="#F7B267" stroke-opacity=".48"/>
+  <rect x="1112" y="270" width="302" height="420" rx="30" fill="#192330" stroke="#78EFAD" stroke-opacity=".48"/>
+
+  <text x="148" y="326" fill="#58D1DF" font-family="IBM Plex Mono, monospace" font-size="22">desktop app</text>
+  <text x="148" y="382" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="34">Electron + React</text>
+  <text x="148" y="434" fill="#DCE5ED" font-family="Space Grotesk, sans-serif" font-size="22">reports</text>
+  <text x="148" y="468" fill="#DCE5ED" font-family="Space Grotesk, sans-serif" font-size="22">warehouse panels</text>
+  <text x="148" y="502" fill="#DCE5ED" font-family="Space Grotesk, sans-serif" font-size="22">customer views</text>
+  <text x="148" y="536" fill="#DCE5ED" font-family="Space Grotesk, sans-serif" font-size="22">QR enrollment</text>
+
+  <text x="646" y="278" fill="#F7B267" font-family="IBM Plex Mono, monospace" font-size="22">backend</text>
+  <text x="646" y="334" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="34">Spring Boot domain core</text>
+  <text x="646" y="388" fill="#DCE5ED" font-family="Space Grotesk, sans-serif" font-size="22">product / category / brand</text>
+  <text x="646" y="422" fill="#DCE5ED" font-family="Space Grotesk, sans-serif" font-size="22">warehouse / stock / devices</text>
+  <text x="646" y="456" fill="#DCE5ED" font-family="Space Grotesk, sans-serif" font-size="22">customer / transaction / receipt</text>
+  <text x="646" y="490" fill="#DCE5ED" font-family="Space Grotesk, sans-serif" font-size="22">security + validation + WebSocket</text>
+  <rect x="678" y="544" width="242" height="50" rx="18" fill="#11161F" stroke="#314355"/>
+  <text x="724" y="575" fill="#F8F0E1" font-family="IBM Plex Mono, monospace" font-size="20">PostgreSQL</text>
+  <rect x="678" y="618" width="242" height="50" rx="18" fill="#11161F" stroke="#314355"/>
+  <text x="706" y="649" fill="#F8F0E1" font-family="IBM Plex Mono, monospace" font-size="20">PDF + mail services</text>
+
+  <text x="1144" y="326" fill="#78EFAD" font-family="IBM Plex Mono, monospace" font-size="22">mobile app</text>
+  <text x="1144" y="382" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="34">Expo + React Native</text>
+  <text x="1144" y="434" fill="#DCE5ED" font-family="Space Grotesk, sans-serif" font-size="22">inventory</text>
+  <text x="1144" y="468" fill="#DCE5ED" font-family="Space Grotesk, sans-serif" font-size="22">cart / checkout</text>
+  <text x="1144" y="502" fill="#DCE5ED" font-family="Space Grotesk, sans-serif" font-size="22">transactions</text>
+  <text x="1144" y="536" fill="#DCE5ED" font-family="Space Grotesk, sans-serif" font-size="22">product add + enrollment</text>
+
+  <path d="M488 484H614" stroke="#58D1DF" stroke-width="6" stroke-linecap="round"/>
+  <path d="M986 484H1112" stroke="#F7B267" stroke-width="6" stroke-linecap="round"/>
+</svg>

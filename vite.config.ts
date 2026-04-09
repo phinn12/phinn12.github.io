@@ -6,10 +6,10 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
-        home: resolve(__dirname, "index.html"),
-        nexusroute: resolve(__dirname, "nexusroute.html"),
-        stokchu: resolve(__dirname, "stokchu.html"),
-        transcendence: resolve(__dirname, "ft-transcendence.html"),
+        home: resolve(__dirname, "app/index.html"),
+        nexusroute: resolve(__dirname, "app/nexusroute.html"),
+        stokchu: resolve(__dirname, "app/stokchu.html"),
+        transcendence: resolve(__dirname, "app/ft-transcendence.html"),
       },
     },
   },

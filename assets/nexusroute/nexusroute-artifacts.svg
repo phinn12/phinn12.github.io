@@ -1,0 +1,35 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1000" rx="40" fill="#10141B"/>
+  <rect x="74" y="74" width="1452" height="852" rx="32" fill="#141C26" stroke="#233140"/>
+  <text x="120" y="146" fill="#F8F0E1" font-family="IBM Plex Mono, monospace" font-size="34">Job artifact contract</text>
+  <text x="120" y="188" fill="#9AABB9" font-family="IBM Plex Mono, monospace" font-size="18">what a routing run leaves behind for operators and systems</text>
+
+  <rect x="120" y="254" width="400" height="560" rx="30" fill="#17212D" stroke="#58D1DF" stroke-opacity=".4"/>
+  <text x="156" y="318" fill="#58D1DF" font-family="IBM Plex Mono, monospace" font-size="22">data artifacts</text>
+  <text x="156" y="384" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="30">normalized.csv</text>
+  <text x="156" y="426" fill="#DCE5ED" font-family="Space Grotesk, sans-serif" font-size="21">cleaned stop list</text>
+  <text x="156" y="496" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="30">route_plan.json</text>
+  <text x="156" y="538" fill="#DCE5ED" font-family="Space Grotesk, sans-serif" font-size="21">vehicle order + route metadata</text>
+  <text x="156" y="608" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="30">metrics.json</text>
+  <text x="156" y="650" fill="#DCE5ED" font-family="Space Grotesk, sans-serif" font-size="21">distance, capacity, warning summaries</text>
+
+  <rect x="600" y="254" width="400" height="560" rx="30" fill="#17212D" stroke="#F7B267" stroke-opacity=".45"/>
+  <text x="636" y="318" fill="#F7B267" font-family="IBM Plex Mono, monospace" font-size="22">visual artifacts</text>
+  <rect x="636" y="360" width="328" height="172" rx="20" fill="#10141B" stroke="#2B3B4D"/>
+  <circle cx="718" cy="420" r="16" fill="#58D1DF"/>
+  <circle cx="812" cy="470" r="16" fill="#F7B267"/>
+  <circle cx="898" cy="424" r="16" fill="#78EFAD"/>
+  <path d="M718 420L812 470L898 424" stroke="#DCE5ED" stroke-width="4" stroke-linecap="round"/>
+  <text x="636" y="580" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="30">route_map.html</text>
+  <text x="636" y="622" fill="#DCE5ED" font-family="Space Grotesk, sans-serif" font-size="21">main map with ordered markers</text>
+  <text x="636" y="692" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="30">vehicle maps</text>
+  <text x="636" y="734" fill="#DCE5ED" font-family="Space Grotesk, sans-serif" font-size="21">per-vehicle HTML map outputs</text>
+
+  <rect x="1080" y="254" width="326" height="560" rx="30" fill="#17212D" stroke="#78EFAD" stroke-opacity=".45"/>
+  <text x="1116" y="318" fill="#78EFAD" font-family="IBM Plex Mono, monospace" font-size="22">operator actions</text>
+  <text x="1116" y="392" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="28">Review route order</text>
+  <text x="1116" y="450" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="28">Open Google links</text>
+  <text x="1116" y="508" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="28">Compare vehicles</text>
+  <text x="1116" y="566" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="28">Read AI warnings</text>
+  <text x="1116" y="624" fill="#F8F0E1" font-family="Space Grotesk, sans-serif" font-size="28">Export or share</text>
+</svg>
